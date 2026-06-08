@@ -1,5 +1,20 @@
 ## Hi there 👋
 
+I'm Geronimo Orozco (Patux), from Guadalajara, Jalisco, México.
+
+I have a bachelor's degree in computer science and a master's degree in information technology and currently I am enrolled in a Live online certified AI Master for Developers.
+
+I work in software engineering and team management.
+
+I'm passionate about software and tech, especially free software, and I sometimes give talks about it.
+
+My hobbies include swimming, mountain biking, barbecues, philosophy, books, and art.
+
+I use X frequently, and you can contact me there. I'd love to connect.
+
+- 🔭 I’m currently working on: [my site](https://www.patux.net) and next version of [YaCOMAS](https://github.com/patux/YaCOMAS) with SDD
+- 🌱 I’m currently learning: Spec Driven Development (SDD)
+
 <!--
 **patux/patux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
