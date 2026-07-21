@@ -12,8 +12,12 @@ My hobbies include swimming, mountain biking, barbecues, philosophy, books, and 
 
 I use X frequently, and you can contact me there. I'd love to connect.
 
-- 🔭 I’m currently working on: [my site](https://www.patux.net) and next version of [YaCOMAS](https://github.com/patux/YaCOMAS) with SDD
-- 🌱 I’m currently learning: Spec Driven Development (SDD)
+### Currently
+
+- 👯 Collaborating in open source communities
+- 🔧 [cron-quiles mantainer](https://github.com/shellaquiles/cron-quiles) 
+- 🔭 Working on: [my site](https://www.patux.net) and next version of [YaCOMAS](https://github.com/patux/YaCOMAS) with SDD
+- 🌱 Learning: Spec Driven Development (SDD)
 
 <!--
 **patux/patux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
