@@ -19,6 +19,10 @@ I use X frequently, and you can contact me there. I'd love to connect.
 - 🔭 Working on: [my site](https://www.patux.net) and next version of [YaCOMAS](https://github.com/patux/YaCOMAS) with SDD
 - 🌱 Learning: Spec Driven Development (SDD)
 
+### Other
+
+[My Intel's github repository](https://github.com/gorozco1)
+
 <!--
 **patux/patux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
